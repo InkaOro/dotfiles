@@ -102,7 +102,7 @@ hash -d auction=/Users/RicardoGonzales/code/InkaOro/auction-reporting
 hash -d upload=/Users/RicardoGonzales/code/InkaOro/artcollectoriq_db
 hash -d amoru=/Users/RicardoGonzales/code/Amoru.ai
 hash -d eco=/Users/RicardoGonzales/code/ecosystem-strategy
-export AGIQ_APPLE_PT='128491729'
+[ -f ~/.zshrc.local ] && source ~/.zshrc.local  # machine-local values, kept out of this public repo
 
 # mini [name] — Mac mini. No arg: plain ssh. With a name: make ~/code/<name> on the mini,
 # open (or reuse) a tmux window of that name in the `fleet` session running Claude Code, and attach.
